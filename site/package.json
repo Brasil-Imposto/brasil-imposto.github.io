@@ -13,12 +13,12 @@
     "build": "astro build"
   },
   "dependencies": {
-    "astro": "7.4.2"
+    "astro": "7.5.3"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "json-schema-to-typescript": "16.0.0",
-    "typescript": "6.0.3",
-    "vitest": "5.0.5"
+    "json-schema-to-typescript": "17.0.2",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
   }
 }
